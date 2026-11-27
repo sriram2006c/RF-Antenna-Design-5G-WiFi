@@ -41,3 +41,8 @@ python -m unittest discover -s tests -v
 1. Open **Ansys Electronics Desktop (AEDT)**.
 2. Go to **Tools → Run Script...** and select `2.4GHz_Parabolic_Reflector/hfss_parabolic_reflector_2400mhz.py`.
 3. Run **HFSS → Validation Check**, then **Analyze All** to inspect `S11`, `VSWR`, and 3D `RealizedGainTotal`.
+
+---
+
+## Development Note
+Antenna specifications (`2.4 GHz` parabolic reflector `D=600 mm, f/D=0.4` and `3.5 GHz` 5G microstrip patch) were defined by **Sriram C.**; the Ansys HFSS AEDT automation script and Python analytical calculators were generated and verified using **AI-assisted prototyping**.
